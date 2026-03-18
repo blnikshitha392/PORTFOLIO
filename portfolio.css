@@ -1,0 +1,79 @@
+
+table {
+    width: 70%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: lavender;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+nav {
+    background-color: lavender;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+
+section {
+    padding: 40px;
+    text-align:justify;
+}
+
+
+h1 {
+    color: purple;
+}
+
+h2 {
+    color: darkviolet;
+}
+
+
+footer {
+    background-color: lavender;
+    text-align: center;
+    padding: 10px;
+}
+span
+{
+    font-style: italic;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: larger;
+}
+ img
+{
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
